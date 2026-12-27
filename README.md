@@ -12,8 +12,8 @@ Agrupamento de clientes com GMM na base Wholesale Customers (UCI).
 
 [Ver detalhes](02-agrupamento-gmm/README.md)
 
-## Minha participação
-PREENCHA: o que você fez em cada trabalho.
+## Sobre
+Trabalhos feitos em grupo para a disciplina de Ciência de Dados. Este repositório é meu registro de estudo, e estou revisando os conceitos de cada projeto..
 
 ## Autoria
-Trabalho em grupo. PREENCHA: nomes dos colegas (se autorizarem).
+Trabalho em grupo. 
